@@ -42,3 +42,29 @@ print(a[::-1]) # reverses the array a
 print(a[-2:]) # [56 12]
 
 print(a[2:10:2]) # [9 2 5 23]
+print('*'*100)
+# slicing in 2D
+
+a1 = np.array([[2, 3, 4, 1], [3, 1, 2, 3], [4, 5, 7, 1], [3, 4, 5, 6]])
+print(a1)
+print('*'*100)
+# 2D array has row and column format, so we need to perform slicing on the basis of row and column
+# variable_name[row_slicing, column_slicing]
+
+print(a1[:2, :]) # 2 3 4 1
+                 # 3 1 2 3
+# [2 3 4 1]
+# [3 1 2 3]
+# [4 5 7 1]
+# [3 4 5 6]
+
+# [2 4]
+# [4 7]
+
+print(a1[::2, ::2])
+
+# zeroth row of data
+print(a1[:1, :])
+
+# zeroth column of data
+print(a1[:, :1])
